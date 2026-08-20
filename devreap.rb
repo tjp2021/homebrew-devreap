@@ -5,21 +5,21 @@
 class Devreap < Formula
   desc "Automatically detect and kill orphaned developer processes"
   homepage "https://github.com/tjp2021/devreap"
-  version "0.1.0"
+  version "0.2.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/tjp2021/devreap/releases/download/v0.1.0/devreap_0.1.0_darwin_amd64.tar.gz"
-      sha256 "d6b6a08eb19d50dd41406d37f844b4239d1b439e028cac499874e96dd239f571"
+      url "https://github.com/tjp2021/devreap/releases/download/v0.2.1/devreap_0.2.1_darwin_amd64.tar.gz"
+      sha256 "dd568961bafc787fe8680360c561c45b3bd7de3a796b5f571fcd2983f2ce7080"
 
       define_method(:install) do
         bin.install "devreap"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/tjp2021/devreap/releases/download/v0.1.0/devreap_0.1.0_darwin_arm64.tar.gz"
-      sha256 "1950a7a89273994722c1c25d1029227f03c93e77d7243a963401f62c068f18a2"
+      url "https://github.com/tjp2021/devreap/releases/download/v0.2.1/devreap_0.2.1_darwin_arm64.tar.gz"
+      sha256 "95ed358c3c9214fa97af16e12c0857ed5126193552f81e49cbe9601fb50ad77d"
 
       define_method(:install) do
         bin.install "devreap"
@@ -29,15 +29,15 @@ class Devreap < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tjp2021/devreap/releases/download/v0.1.0/devreap_0.1.0_linux_amd64.tar.gz"
-      sha256 "266df5aca74aaa3a622004417650d192ab6257e5e574ea8972f2cb6744615082"
+      url "https://github.com/tjp2021/devreap/releases/download/v0.2.1/devreap_0.2.1_linux_amd64.tar.gz"
+      sha256 "708afd24bc345831a6762c318cf2e7de44d67eb2b8fa18d692853e362001f52a"
       define_method(:install) do
         bin.install "devreap"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/tjp2021/devreap/releases/download/v0.1.0/devreap_0.1.0_linux_arm64.tar.gz"
-      sha256 "340a80b438410eff224b81b1926d39d5a02718137682ea0fe3d40258b8736b31"
+      url "https://github.com/tjp2021/devreap/releases/download/v0.2.1/devreap_0.2.1_linux_arm64.tar.gz"
+      sha256 "eff29ccfcced098aee7fe1a94ba55d899696557a954defb65a5080a360da25cb"
       define_method(:install) do
         bin.install "devreap"
       end
